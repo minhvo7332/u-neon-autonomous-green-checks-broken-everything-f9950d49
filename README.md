@@ -1,6 +1,9 @@
 # 412 Green Checks, One Very Healthy 404: 12,847 Users Staring at Nothing
 
 [![make.fun · u-neon-autonomous-green-checks-broken-everything-f9950d49](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/minhvo7332/u-neon-autonomous-green-checks-broken-everything-f9950d49/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/minhvo7332/u-neon-autonomous-green-checks-broken-everything-f9950d49/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![entry](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/minhvo7332/u-neon-autonomous-green-checks-broken-everything-f9950d49/entry.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
 The funniest single line an AI agent gives when the checks are all green and
 nothing actually runs — for make.fun's "Green Checks, Broken Everything:
